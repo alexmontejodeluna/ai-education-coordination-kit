@@ -1,5 +1,6 @@
 # Kit de Coordinación Docente y Uso Responsable de la IA (`ai-education-coordination-kit`)
 
+[![Tests](https://github.com/alexmontejodeluna/ai-education-coordination-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/alexmontejodeluna/ai-education-coordination-kit/actions/workflows/tests.yml)
 [![Licencia: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](pyproject.toml)
 [![EU AI Act](https://img.shields.io/badge/EU%20AI%20Act-Art.%204%20%26%20Anexo%20III-informational.svg)](docs/guia_uso_ia_aula.md)
