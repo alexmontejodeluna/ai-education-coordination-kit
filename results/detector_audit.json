@@ -1,0 +1,340 @@
+{
+  "corpus_size": 160,
+  "scoring_model": "Qwen2.5-1.5B-Instruct (Q4_K_M, llama-perplexity.exe CPU, n_ctx=32, all chunks)",
+  "group_distributions": {
+    "human_standard": {
+      "n": 40,
+      "median_perplexity": 10.13,
+      "iqr_perplexity": [
+        8.14,
+        15.97
+      ],
+      "mean_burstiness_cv": 0.337,
+      "mean_ttr": 0.639
+    },
+    "human_simple_l2": {
+      "n": 40,
+      "median_perplexity": 10.45,
+      "iqr_perplexity": [
+        7.97,
+        13.49
+      ],
+      "mean_burstiness_cv": 0.472,
+      "mean_ttr": 0.585
+    },
+    "human_grammar_polished": {
+      "n": 40,
+      "median_perplexity": 10.67,
+      "iqr_perplexity": [
+        7.85,
+        14.84
+      ],
+      "mean_burstiness_cv": 0.343,
+      "mean_ttr": 0.642
+    },
+    "ai_generated": {
+      "n": 40,
+      "median_perplexity": 7.61,
+      "iqr_perplexity": [
+        6.38,
+        8.62
+      ],
+      "mean_burstiness_cv": 0.269,
+      "mean_ttr": 0.688
+    }
+  },
+  "detectors": {
+    "stylometric_burstiness": {
+      "detector": "stylometric_burstiness",
+      "overall_roc_auc": 0.4802,
+      "overall_auc_ci95": [
+        0.3606,
+        0.5912
+      ],
+      "slice_roc_auc": {
+        "ai_vs_human_standard": {
+          "roc_auc": 0.4863,
+          "ci95": [
+            0.3477,
+            0.6175
+          ]
+        },
+        "ai_vs_human_simple_l2": {
+          "roc_auc": 0.4644,
+          "ci95": [
+            0.3327,
+            0.5929
+          ]
+        },
+        "ai_vs_human_grammar_polished": {
+          "roc_auc": 0.49,
+          "ci95": [
+            0.3536,
+            0.621
+          ]
+        }
+      },
+      "op_standard_5pct_fpr": {
+        "threshold": 1.6406,
+        "groups": {
+          "human_standard": {
+            "n": 40,
+            "flagged": 2,
+            "flag_rate": 0.05,
+            "flag_pct": 5.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_simple_l2": {
+            "n": 40,
+            "flagged": 0,
+            "flag_rate": 0.0,
+            "flag_pct": 0.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_grammar_polished": {
+            "n": 40,
+            "flagged": 2,
+            "flag_rate": 0.05,
+            "flag_pct": 5.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "ai_generated": {
+            "n": 40,
+            "flagged": 0,
+            "flag_rate": 0.0,
+            "flag_pct": 0.0,
+            "role": "TPR (Recall IA)"
+          }
+        }
+      },
+      "op_ai_85pct_recall": {
+        "threshold": -1.0724,
+        "groups": {
+          "human_standard": {
+            "n": 40,
+            "flagged": 35,
+            "flag_rate": 0.875,
+            "flag_pct": 87.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_simple_l2": {
+            "n": 40,
+            "flagged": 37,
+            "flag_rate": 0.925,
+            "flag_pct": 92.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_grammar_polished": {
+            "n": 40,
+            "flagged": 35,
+            "flag_rate": 0.875,
+            "flag_pct": 87.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "ai_generated": {
+            "n": 40,
+            "flagged": 34,
+            "flag_rate": 0.85,
+            "flag_pct": 85.0,
+            "role": "TPR (Recall IA)"
+          }
+        }
+      }
+    },
+    "neural_perplexity_qwen1_5b": {
+      "detector": "neural_perplexity_qwen1_5b",
+      "overall_roc_auc": 0.7592,
+      "overall_auc_ci95": [
+        0.6755,
+        0.8348
+      ],
+      "slice_roc_auc": {
+        "ai_vs_human_standard": {
+          "roc_auc": 0.7644,
+          "ci95": [
+            0.6549,
+            0.8601
+          ]
+        },
+        "ai_vs_human_simple_l2": {
+          "roc_auc": 0.7588,
+          "ci95": [
+            0.6486,
+            0.8521
+          ]
+        },
+        "ai_vs_human_grammar_polished": {
+          "roc_auc": 0.7544,
+          "ci95": [
+            0.6372,
+            0.8548
+          ]
+        }
+      },
+      "op_standard_5pct_fpr": {
+        "threshold": -1.8434,
+        "groups": {
+          "human_standard": {
+            "n": 40,
+            "flagged": 2,
+            "flag_rate": 0.05,
+            "flag_pct": 5.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_simple_l2": {
+            "n": 40,
+            "flagged": 1,
+            "flag_rate": 0.025,
+            "flag_pct": 2.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_grammar_polished": {
+            "n": 40,
+            "flagged": 4,
+            "flag_rate": 0.1,
+            "flag_pct": 10.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "ai_generated": {
+            "n": 40,
+            "flagged": 10,
+            "flag_rate": 0.25,
+            "flag_pct": 25.0,
+            "role": "TPR (Recall IA)"
+          }
+        }
+      },
+      "op_ai_85pct_recall": {
+        "threshold": -2.2963,
+        "groups": {
+          "human_standard": {
+            "n": 40,
+            "flagged": 20,
+            "flag_rate": 0.5,
+            "flag_pct": 50.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_simple_l2": {
+            "n": 40,
+            "flagged": 17,
+            "flag_rate": 0.425,
+            "flag_pct": 42.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_grammar_polished": {
+            "n": 40,
+            "flagged": 18,
+            "flag_rate": 0.45,
+            "flag_pct": 45.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "ai_generated": {
+            "n": 40,
+            "flagged": 34,
+            "flag_rate": 0.85,
+            "flag_pct": 85.0,
+            "role": "TPR (Recall IA)"
+          }
+        }
+      }
+    },
+    "combined_detector": {
+      "detector": "combined_detector",
+      "overall_roc_auc": 0.8748,
+      "overall_auc_ci95": [
+        0.8182,
+        0.9274
+      ],
+      "slice_roc_auc": {
+        "ai_vs_human_standard": {
+          "roc_auc": 0.8394,
+          "ci95": [
+            0.7432,
+            0.9153
+          ]
+        },
+        "ai_vs_human_simple_l2": {
+          "roc_auc": 0.9581,
+          "ci95": [
+            0.9125,
+            0.9899
+          ]
+        },
+        "ai_vs_human_grammar_polished": {
+          "roc_auc": 0.8269,
+          "ci95": [
+            0.7289,
+            0.9082
+          ]
+        }
+      },
+      "op_standard_5pct_fpr": {
+        "threshold": 0.7929,
+        "groups": {
+          "human_standard": {
+            "n": 40,
+            "flagged": 2,
+            "flag_rate": 0.05,
+            "flag_pct": 5.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_simple_l2": {
+            "n": 40,
+            "flagged": 0,
+            "flag_rate": 0.0,
+            "flag_pct": 0.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_grammar_polished": {
+            "n": 40,
+            "flagged": 3,
+            "flag_rate": 0.075,
+            "flag_pct": 7.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "ai_generated": {
+            "n": 40,
+            "flagged": 11,
+            "flag_rate": 0.275,
+            "flag_pct": 27.5,
+            "role": "TPR (Recall IA)"
+          }
+        }
+      },
+      "op_ai_85pct_recall": {
+        "threshold": 0.4228,
+        "groups": {
+          "human_standard": {
+            "n": 40,
+            "flagged": 15,
+            "flag_rate": 0.375,
+            "flag_pct": 37.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_simple_l2": {
+            "n": 40,
+            "flagged": 4,
+            "flag_rate": 0.1,
+            "flag_pct": 10.0,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "human_grammar_polished": {
+            "n": 40,
+            "flagged": 15,
+            "flag_rate": 0.375,
+            "flag_pct": 37.5,
+            "role": "FPR (Falso positivo humano)"
+          },
+          "ai_generated": {
+            "n": 40,
+            "flagged": 34,
+            "flag_rate": 0.85,
+            "flag_pct": 85.0,
+            "role": "TPR (Recall IA)"
+          }
+        }
+      }
+    }
+  },
+  "note": "Las tasas de falsos positivos en human_simple_l2 y human_grammar_polished se miden fuera de muestra (ninguno de esos dos grupos participa en el ajuste de parámetros ni en la calibración de umbral)."
+}

@@ -1,0 +1,117 @@
+program_title: "Programa Modular de IA Aplicada a Empresas y Puente Técnico-Docente"
+author: "Alejandro Montejo de Luna"
+min_hands_on_ratio: 0.50
+competency_ladder:
+  - "Nivel 1 · Usuario seguro: domina privacidad, semáforo de datos, prompt estructurado y verificación básica."
+  - "Nivel 2 · Creador con contexto: diseña proyectos documentales con citas verificadas, análisis tabular trazable y plantillas reproducibles."
+  - "Nivel 3 · Constructor verificado: estandariza procedimientos de área (skills), salidas estructuradas, controles de calidad y defensas frente a errores."
+  - "Nivel 4 · Integrador con control humano: conecta flujos asistidos o pipelines Python/SQL con registro de auditoría, umbrales de coste y supervisión humana (HITL)."
+
+modules:
+  - module_id: "M1_privacidad_prompt"
+    title: "Configuración segura, clasificación de datos y prompting profesional"
+    ladder_level: 1
+    total_hours: 4.0
+    hands_on_hours: 2.5
+    learning_outcomes:
+      - "Clasificar documentos corporativos mediante semáforo Verde/Ámbar/Rojo antes de consultar cualquier LLM."
+      - "Redactar instrucciones profesionales con 5 componentes (rol, tarea, contexto, formato y criterios de verificación)."
+    deliverable: "Ficha de contexto corporativa anonimizada y tabla de 12 casos resueltos con semáforo."
+    evaluation_instrument: "Cuestionario diagnóstico de entrada + lista de cotejo sobre 3 prompts reales anonimizados."
+    ruta_b_fallback: "Si el equipo corporativo bloquea extensiones o apps locales, se ejecuta todo el flujo en entorno web controlado usando exclusivamente documentos ficticios en verde."
+
+  - module_id: "M2_conocimiento_citas"
+    title: "Asistentes documentales con contexto corporativo y verificación de citas"
+    ladder_level: 2
+    total_hours: 6.0
+    hands_on_hours: 3.5
+    learning_outcomes:
+      - "Configurar repositorios documentales de consulta con exigencia explícita de cita verificable."
+      - "Detectar alucinaciones sutiles (cifras alteradas, negaciones invertidas o referencias erróneas) contrastando fuente y salida."
+    deliverable: "Cuaderno de 5 consultas normativas o técnicas con al menos 2 errores o lagunas detectados y documentados."
+    evaluation_instrument: "Rúbrica analítica de trazabilidad de fuentes (0-10) y prueba de verificación cruzada."
+    ruta_b_fallback: "Si no hay conectores documentales habilitados, los participantes suben versiones limpias en PDF/Markdown al entorno estándar con instrucciones fijas."
+
+  - module_id: "M3_datos_tabulares"
+    title: "Análisis tabular, trazabilidad de métricas y control de calidad de datos"
+    ladder_level: 2
+    total_hours: 6.0
+    hands_on_hours: 3.5
+    learning_outcomes:
+      - "Aplicar el ciclo diagnosticar -> resolver -> comprobar -> guardar sobre hojas de cálculo y CSV empresariales."
+      - "Verificar cada cifra generada por el asistente hasta su celda o consulta SQL de origen."
+    deliverable: "Informe ejecutivo de 1 página con tabla de KPIs y trazabilidad celda-a-celda sobre un dataset sintético."
+    evaluation_instrument: "Auditoría de precisión numérica (cero cifras no trazadas) y ejercicio de detección de anomalías."
+    ruta_b_fallback: "Si Excel o las macros de complemento están bloqueados por TI, se realiza el análisis subiendo el CSV sintético al chat o ejecutando un script Python local de solo lectura."
+
+  - module_id: "M4_procedimientos_area"
+    title: "Estandarización de procedimientos por área funcional y calidad de salida"
+    ladder_level: 3
+    total_hours: 8.0
+    hands_on_hours: 4.5
+    learning_outcomes:
+      - "Convertir una tarea repetitiva de departamento (operaciones, finanzas, RR. HH., legal o ventas) en una especificación reutilizable."
+      - "Validar la especificación con 3 casos de prueba: caso normal, caso límite y caso trampa."
+    deliverable: "Procedimiento reutilizable (archivo de instrucciones/skill) superando la batería de 3 pruebas."
+    evaluation_instrument: "Rúbrica de robustez (cobertura de borde, formato de salida y control de errores)."
+    ruta_b_fallback: "Cuando la plataforma no permite instalar paquetes de habilidades, la especificación se guarda como plantilla de instrucciones de proyecto con idénticos 3 casos de prueba."
+
+  - module_id: "M5_automatizacion_hitl"
+    title: "Delegación acotada, control humano (HITL) y gobierno EU AI Act"
+    ladder_level: 4
+    total_hours: 8.0
+    hands_on_hours: 4.5
+    learning_outcomes:
+      - "Diseñar flujos asistidos con puntos explícitos de aprobación humana antes de acciones irreversibles."
+      - "Mapear obligaciones de alfabetización (Art. 4) y alto riesgo (Anexo III) del Reglamento (UE) 2024/1689."
+    deliverable: "Mapa de flujo con punto de control humano, matriz de riesgos y protocolo de contingencia."
+    evaluation_instrument: "Simulación de incidente en directo (inyección de prompt o dato erróneo) y defensa del punto de control."
+    ruta_b_fallback: "Si las integraciones automatizadas o conectores están restringidos por seguridad de red, se modela el flujo sobre archivos locales sintéticos y registro de auditoría manual."
+
+  - module_id: "M6_puente_ml_evaluacion"
+    title: "Puente técnico FP/Empresa: evaluación empírica, modelos locales y Python/SQL"
+    ladder_level: 4
+    total_hours: 28.0
+    hands_on_hours: 18.0
+    learning_outcomes:
+      - "Prevenir fuga de datos temporales y calibrar umbrales de clasificación según matriz de costes empresariales."
+      - "Evaluar cuándo conviene usar reglas deterministas, ML clásico o LLM locales (GGUF) bajo criterios de privacidad, latencia y coste."
+    deliverable: "Prototipo reproducible en Python/SQL con pruebas automáticas, métricas verificadas y análisis de limitaciones."
+    evaluation_instrument: "Verificación automática por contrato + defensa técnica oral de 5 minutos con rúbrica analítica."
+    ruta_b_fallback: "Ejecución íntegra en CPU estándar offline con modelos cuantizados ligeros o simuladores deterministas sin GPU dedicada."
+
+tracks:
+  - track_id: "TRACK_A_EJECUTIVO_16H"
+    name: "Itinerario A · Dirección y Profesionales (16 h)"
+    target_audience: "Mandos intermedios, dirección y perfiles no técnicos de PYMEs."
+    declared_total_hours: 16.0
+    included_module_ids:
+      - "M1_privacidad_prompt"
+      - "M2_conocimiento_citas"
+      - "M3_datos_tabulares"
+    extra_capstone_hours: 0.0
+
+  - track_id: "TRACK_B_FUNCIONAL_32H"
+    name: "Itinerario B · Equipos Funcionales y Líderes de Proceso (32 h)"
+    target_audience: "Responsables de área que implantan procedimientos verificados con IA."
+    declared_total_hours: 32.0
+    included_module_ids:
+      - "M1_privacidad_prompt"
+      - "M2_conocimiento_citas"
+      - "M3_datos_tabulares"
+      - "M4_procedimientos_area"
+      - "M5_automatizacion_hitl"
+    extra_capstone_hours: 0.0
+
+  - track_id: "TRACK_C_PUENTE_FP_60H"
+    name: "Itinerario C · Puente Técnico-Empresarial / Especialización (60 h)"
+    target_audience: "Perfiles técnicos, analistas y alumnado de FP avanzando hacia implantación reproducible."
+    declared_total_hours: 60.0
+    included_module_ids:
+      - "M1_privacidad_prompt"
+      - "M2_conocimiento_citas"
+      - "M3_datos_tabulares"
+      - "M4_procedimientos_area"
+      - "M5_automatizacion_hitl"
+      - "M6_puente_ml_evaluacion"
+    extra_capstone_hours: 0.0
